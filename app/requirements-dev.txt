@@ -1,5 +1,5 @@
 -r requirements.txt
-pytest==8.4.1
+pytest==9.0.3
 # coverage est épinglé explicitement : l'erreur "No matching distribution found for coverage>=7.5"
 # venait de la résolution libre de la dépendance de pytest-cov sur le miroir pip du CI.
 coverage==7.9.2
