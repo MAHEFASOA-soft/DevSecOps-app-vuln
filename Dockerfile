@@ -1,4 +1,4 @@
-FROM python:3.9
+FROM localhost:5000/devsecops/python-base:1
 
 ENV PYTHONUNBUFFERED=1
 RUN mkdir -p /app && cd /app
